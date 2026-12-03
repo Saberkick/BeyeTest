@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beyetest"
+version = "0.1.0"
+description = "Conflict-aware Bayesian curriculum learning for paired image restoration"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.6", "numpy>=1.24", "Pillow>=10"]
+
+[project.optional-dependencies]
+lpips = ["lpips>=0.1.4"]
+
+[project.scripts]
+beyetest = "beyetest.cli:main"
+
+[tool.setuptools]
+packages = ["beyetest"]
